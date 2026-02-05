@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MoneyWakeUp Premium</title>
+    <link rel="manifest" href="/MoneyWakeUp-PWA-Premium/manifest.json" />
+    <meta name="theme-color" content="#2b6cb0" />
+    <link rel="icon" href="/MoneyWakeUp-PWA-Premium/icon-192.png" sizes="192x192" />
+  </head>
+  <body>
+    <h1>MoneyWakeUp — Premium</h1>
+    <p>Welcome to the premium version of MoneyWakeUp PWA.</p>
+
+    <script>
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/MoneyWakeUp-PWA-Premium/service-worker.js')
+          .then(() => console.log('Service Worker registered'))
+          .catch(err => console.error('SW registration failed:', err));
+      }
+    </script>
+  </body>
+</html>
